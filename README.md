@@ -1,3 +1,8 @@
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-SQL-blue)
+![Modelagem](https://img.shields.io/badge/Modelagem-DER%20%7C%20L%C3%B3gico-orange)
+![DBeaver](https://img.shields.io/badge/DBeaver-Tool-green)
+![Database](https://img.shields.io/badge/Database-Project-red)
+![Status](https://img.shields.io/badge/status-concluded-brightgreen)
 # Sistema de Oficina Mecânica // Projeto Final Banco de Dados
 
 Banco de dados relacional desenvolvido para o gerenciamento completo de uma oficina mecânica, substituindo o controle manual por uma estrutura íntegra e escalável.
