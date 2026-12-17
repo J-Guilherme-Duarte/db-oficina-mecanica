@@ -112,8 +112,26 @@ Este projeto foi desenvolvido com o objetivo de praticar:
 - Agregações (`COUNT`, `SUM`, `AVG`, `GROUP BY`, `HAVING`)
 - Subconsultas (Subqueries)
 
+## Como Executar o Projeto
+
+1. Clone o repositório:
+```bash
+git clone https://github.com/J-Guilherme-Duarte/db-oficina-mecanica.git
+```
+
+2. Acesse a pasta do projeto:
+```bash
+cd db-oficina-mecanica
+```
+
+3. No **DBeaver** (ou outro cliente PostgreSQL de sua preferência), crie um banco de dados e execute os scripts da pasta `sql/` na seguinte ordem:
+   - `01_ddl_tabelas.sql` — Criação das tabelas e constraints
+   - `02_dml_inserts.sql` — Inserção dos dados de teste
+   - `03_dql_relatorios.sql` — Execução dos 9 relatórios gerenciais
+
 ## Equipe
 
-- Guilherme Duarte
-- João Gabriel
-- Carlos Eduardo
+- [Guilherme Duarte](https://github.com/J-Guilherme-Duarte)
+- [João Gabriel](https://github.com/joaog139)
+- [Carlos](https://github.com/Carlos1630)
+
